@@ -2,7 +2,7 @@ Welcome to the Maven-Notes wiki!
 
 ## POM Execution: 
 We create pom file to run 
-
+  
   <build>
 		<plugins>
 			<plugin>
@@ -63,3 +63,4 @@ We create pom file to run
 		</profile>
 	</profiles>
   </project>
+  
