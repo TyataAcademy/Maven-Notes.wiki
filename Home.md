@@ -2,8 +2,8 @@ Welcome to the Maven-Notes wiki!
 
 ## POM Execution: 
 We create pom file to in order to run some build job. The default tag is used to run specific build job for given pom and project. But if you want to add additional build job under same pom file you will need to add profiles tag and do the appropriate configuration. Below is the example of that. More update will be coming soon.
-  
-  <build>
+`
+ <build>
 		<plugins>
 			<plugin>
 				<groupId>org.codehaus.mojo</groupId>
@@ -18,7 +18,7 @@ We create pom file to in order to run some build job. The default tag is used to
 					</execution>
 				</executions>
 				<configuration>
-					<mainClass>com.hcsc.premdisc.rts.tools.RateTableConverter</mainClass>
+					<mainClass>com.companyname.projectname.rts.tools.RateTableConverter</mainClass>
 					<arguments>
 						<argument>${baseline}</argument>
 						<argument>${rtsUser}</argument>
@@ -48,7 +48,7 @@ We create pom file to in order to run some build job. The default tag is used to
 							</execution>
 						</executions>
 						<configuration>
-							<mainClass>com.hcsc.premdisc.rts.tools.IdMethodConverter</mainClass>
+							<mainClass>com.companyname.projectname.rts.tools.IdMethodConverter</mainClass>
 							<arguments>
 								<argument>${baseline}</argument>
 								<argument>${rtsUser}</argument>
@@ -63,4 +63,6 @@ We create pom file to in order to run some build job. The default tag is used to
 		</profile>
 	</profiles>
   </project>
+`
+
   
